@@ -1,0 +1,126 @@
+Universal Selector
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Element Selector */
+p {
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ID Selector */
+#header {
+    background: #4f594d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Group Selector */
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Pseudo-class */
+nav a:hover {
+    color: yellow;
+}
+
+/* Layout */
+.container {
+    display: flex;
+}
+
+.main {
+    width: 75%;
+    padding: 20px;
+}
+
+.sidebar {
+    width: 25%;
+    background: #ecf0f1;
+    padding: 20px;
+}
+
+/* Class Selector */
+.card {
+    background: #f9f9f9;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 2px solid #ddd;
+}
+
+/* Descendant Selector */
+div p {
+    font-size: 15px;
+}
+
+/* Child Selector */
+.card > p {
+    color: #555;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+    border: 2px solid rgb(0, 0, 0);
+}
+
+/* Pseudo-element */
+p::first-letter {
+    font-size: 20px;
+    font-weight: bold;
+    color: #e74c3c;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea, select {
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+/* Box Model */
+.box {
+    margin: 10px;
+    padding: 15px;
+    border: 3px solid #3498db;
+}
+
+/* Footer */
+footer {
+     background: #4f594d;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
